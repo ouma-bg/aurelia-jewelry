@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --gold: #c9a84c;
+  --surface: 250 250 248;
+  --surface-muted: 240 238 232;
+  --foreground: 10 10 10;
+  --muted: 90 90 88;
+}
+
+.dark {
+  --gold: #c9a84c;
+  --surface: 10 10 10;
+  --surface-muted: 18 18 18;
+  --foreground: 250 250 248;
+  --muted: 160 158 152;
+}
+
+body {
+  @apply bg-surface text-foreground antialiased;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
